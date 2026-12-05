@@ -1,4 +1,5 @@
-const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
+const API_URL =
+  import.meta.env.VITE_API_URL || "https://ai-chatbot-backend-uteq.onrender.com";
 
 export function getToken() {
   return localStorage.getItem("token");
